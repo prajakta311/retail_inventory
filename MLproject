@@ -1,0 +1,4 @@
+name: retail-inventory-mlops
+entry_points:
+  train:
+    command: "python src/train/train.py"

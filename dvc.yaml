@@ -1,0 +1,16 @@
+stages:
+  prepare_data:
+    cmd: python src/data/prepare.py data/raw data/processed
+    deps:
+    - src/data/prepare.py
+    - data/raw
+    outs:
+    - data/processed
+
+  train_model:
+    cmd: python src/train/train.py
+    deps:
+    - src/train/train.py
+    - data/processed
+    outs:
+    - models/best.pt

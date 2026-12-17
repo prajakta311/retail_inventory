@@ -1,0 +1,6 @@
+outs:
+- md5: 333dfea83af5a15a2f27e74a3d7b06a2.dir
+  size: 7003402
+  nfiles: 258
+  hash: md5
+  path: coco128

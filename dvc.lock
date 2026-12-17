@@ -1,0 +1,16 @@
+schema: '2.0'
+stages:
+  prepare_data:
+    cmd: python src/data/prepare.py data/raw data/processed
+    deps:
+    - path: data/raw
+      hash: md5
+      md5: 00feead1e9feda91fa5dbbad15f061d3.dir
+      size: 13986556
+      nfiles: 261
+    outs:
+    - path: data/processed
+      hash: md5
+      md5: 2e7946a43b644ed5d250b2c9d6506c76.dir
+      size: 6967245
+      nfiles: 255
