@@ -5,12 +5,33 @@ stages:
     deps:
     - path: data/raw
       hash: md5
-      md5: 00feead1e9feda91fa5dbbad15f061d3.dir
-      size: 13986556
-      nfiles: 261
+      md5: 23e63b814e999cd06b432fb81ab0aba0.dir
+      size: 14031437
+      nfiles: 262
+    - path: src/data/prepare.py
+      hash: md5
+      md5: fc542a890f7275c2be2349b771b1c0ee
+      size: 1547
     outs:
     - path: data/processed
       hash: md5
-      md5: 2e7946a43b644ed5d250b2c9d6506c76.dir
-      size: 6967245
+      md5: 35972809d70aa5a9ac0742228354b2bb.dir
+      size: 6968525
       nfiles: 255
+  train_model:
+    cmd: python src/train/train.py
+    deps:
+    - path: data/processed
+      hash: md5
+      md5: 35972809d70aa5a9ac0742228354b2bb.dir
+      size: 6968525
+      nfiles: 255
+    - path: src/train/train.py
+      hash: md5
+      md5: 056018be4efa992e12a15c6914711508
+      size: 717
+    outs:
+    - path: models/best.pt
+      hash: md5
+      md5: 6372ab96ca5d0f126a2534a2830ffd39
+      size: 6525674

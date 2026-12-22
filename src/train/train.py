@@ -4,7 +4,7 @@ from pathlib import Path
 from ultralytics import YOLO, settings
 
 os.environ["MLFLOW_TRACKING_URI"] = "http://localhost:5000"
-os.environ["MLFLOW_EXPERIMENT_NAME"] = "retail-inventory-v1"
+os.environ["MLFLOW_EXPERIMENT_NAME"] = "retail_inventory-v1"
 settings.update({"mlflow": True, "wandb": False})
 
 model = YOLO("yolov8n.pt")

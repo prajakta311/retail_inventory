@@ -1,0 +1,10 @@
+.git
+.venv
+.venv-1
+data
+runs
+mlartifacts
+wandb
+mlflow.db
+models/*
+!models/sku_best.pt
