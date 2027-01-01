@@ -1,0 +1,4 @@
+[core]
+    remote = localstore
+['remote "localstore"']
+    url = C:/Users/praja/Documents/Projects/retail_invetory_dvc_storage

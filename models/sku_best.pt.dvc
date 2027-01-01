@@ -1,0 +1,5 @@
+outs:
+- md5: b94de886fa299522d60870e5ba0473de
+  size: 6478378
+  hash: md5
+  path: sku_best.pt
