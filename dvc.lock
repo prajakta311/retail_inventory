@@ -35,3 +35,19 @@ stages:
       hash: md5
       md5: 6372ab96ca5d0f126a2534a2830ffd39
       size: 6525674
+  evaluate:
+    cmd: python src/eval/evaluate.py
+    deps:
+    - path: models/sku_best.pt
+      hash: md5
+      md5: b94de886fa299522d60870e5ba0473de
+      size: 6478378
+    - path: src/eval/evaluate.py
+      hash: md5
+      md5: 2f4f6b36993e8a30cf1b0048bf9f7a5a
+      size: 1488
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: be156c1c2c44351363c0a5617db73d80
+      size: 176

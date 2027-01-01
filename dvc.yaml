@@ -14,3 +14,11 @@ stages:
     - data/processed
     outs:
     - models/best.pt
+  evaluate:
+    cmd: python src/eval/evaluate.py
+    deps:
+    - models/sku_best.pt
+    - src/eval/evaluate.py
+    metrics:
+    - metrics.json:
+        cache: false

@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "precision": 0.7836,
+  "recall": 0.6852,
+  "mAP50": 0.7536,
+  "mAP50-95": 0.4036,
+  "count_images_checked": 50,
+  "mean_count_error_pct": 14.84
+}
